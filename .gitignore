@@ -1,0 +1,11 @@
+# Ejecutables
+visor
+prueba_ppm
+*.o
+
+# Salidas del programa
+*.ppm
+perfil_rendimiento.txt
+
+# macOS
+.DS_Store
