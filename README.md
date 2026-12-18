@@ -6,7 +6,7 @@ profundidad y luz están escritos a mano en C++, siguiendo *Computer Graphics fr
 de Gabriel Gambetta. No usa OpenGL ni ninguna librería de gráficas 3D; SDL2 solo abre la
 ventana, copia el arreglo de píxeles a la pantalla y lee el teclado y el mouse.
 
-Proyecto final del curso de gráficas por computadora COMP 4046 (UPRM).
+Proyecto final del curso de gráficas por computadora COMP 4046.
 
 | Día | Noche |
 | --- | --- |
